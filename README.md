@@ -4,7 +4,7 @@ File manager
 * Read
 * Update
 * Delete
- Built with python and streamlit
+ Built with python and streamlit using  VS code and Claud
 
 ## Run it
 pip install streamlit
